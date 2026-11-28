@@ -1,7 +1,7 @@
-# Big-Data-CROP-ANALYSIS
-Big data Project
+# Crop Analysis
 
-Hosted Site Link: https://cropanalysis.herokuapp.com/
+Crop data analysis for Indian regions using big data techniques, with emergency alerts for farmers.
 
+**Built with:** Node.js, Express, EJS
 
 _Last worked on in May 2020._
